@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My GDPS</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101322;
+            color: white;
+        }
+
+        header {
+            background: linear-gradient(135deg, #5865f2, #8b5cf6);
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #d8d8ff;
+        }
+
+        .hero {
+            min-height: 550px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background:
+                radial-gradient(circle at top, #29306b 0%, #101322 55%);
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #c9c9d8;
+            margin-bottom: 35px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #5865f2;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-weight: bold;
+            margin: 5px;
+            transition: 0.2s;
+        }
+
+        .button:hover {
+            background: #7280ff;
+            transform: translateY(-2px);
+        }
+
+        .download {
+            background: #22c55e;
+        }
+
+        .download:hover {
+            background: #16a34a;
+        }
+
+        section {
+            padding: 70px 8%;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #1a1f35;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #292f4d;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #8b9aff;
+        }
+
+        .card p {
+            color: #b8bbca;
+            line-height: 1.6;
+        }
+
+        .download-box {
+            max-width: 700px;
+            margin: auto;
+            background: #1a1f35;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .download-box p {
+            color: #bbb;
+            margin: 15px 0 25px;
+        }
+
+        footer {
+            background: #090b14;
+            text-align: center;
+            padding: 30px;
+            color: #888;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            nav a {
+                margin-left: 10px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">My GDPS</div>
+
+        <nav>
+            <a href="#home">Trang chủ</a>
+            <a href="#features">Tính năng</a>
+            <a href="#download">Tải xuống</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div>
+                <h1>My GDPS</h1>
+
+                <p>
+                    Chào mừng bạn đến với GDPS của chúng tôi!
+                    <br>
+                    Tạo level, chơi game và khám phá cộng đồng.
+                </p>
+
+                <a href="#download" class="button download">
+                    DOWNLOAD
+                </a>
+
+                <a href="#features" class="button">
+                    TÌM HIỂU THÊM
+                </a>
+            </div>
+        </section>
+
+        <section id="features">
+            <h2>Tính năng</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>🎮 GDPS</h3>
+                    <p>
+                        Server Geometry Dash riêng với nhiều
+                        tính năng và nội dung tùy chỉnh.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>⭐ Tạo Level</h3>
+                    <p>
+                        Tạo và chia sẻ những level của riêng bạn
+                        với cộng đồng.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>🏆 Leaderboard</h3>
+                    <p>
+                        Theo dõi thành tích và cạnh tranh với
+                        những người chơi khác.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>👥 Cộng đồng</h3>
+                    <p>
+                        Tham gia cộng đồng GDPS và cùng nhau
+                        khám phá những level mới.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="download">
+            <h2>Tải GDPS</h2>
+
+            <div class="download-box">
+                <h3>My GDPS Client</h3>
+
+                <p>
+                    Tải client GDPS và bắt đầu chơi ngay hôm nay.
+                </p>
+
+                <!-- Đổi link bên dưới thành link tải thật của bạn -->
+                <a
+                    href="YOUR_DOWNLOAD_LINK"
+                    class="button download"
+                >
+                    ⬇ TẢI XUỐNG
+                </a>
+
+                <!-- Đổi link thành Discord của bạn -->
+                <a
+                    href="YOUR_DISCORD_LINK"
+                    class="button"
+                    target="_blank"
+                >
+                    Discord
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My GDPS. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
